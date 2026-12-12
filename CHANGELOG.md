@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.5](https://github.com/geoql/maplibre-gl-starfield/compare/v0.1.4...v0.1.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **release:** keep the published peer ranges, and let GitHub sign the release ([8628db7](https://github.com/geoql/maplibre-gl-starfield/commit/8628db733f76c69b9dad83d8aec5f211edcf66f1))
+* **release:** keep the published peer ranges, and let GitHub sign the release ([2ceea30](https://github.com/geoql/maplibre-gl-starfield/commit/2ceea30b59224de47e1bfa1dbba8fa25a4fe4d8f))
+
+
+### Miscellaneous
+
+* **deps:** upgrade every dependency to its latest release ([#43](https://github.com/geoql/maplibre-gl-starfield/issues/43)) ([405b260](https://github.com/geoql/maplibre-gl-starfield/commit/405b2602bcb21e550be39ae01afc70c38393ef9b))
+
 ## [0.1.4](https://github.com/geoql/maplibre-gl-starfield/compare/v0.1.3...v0.1.4) (2026-10-28)
 
 
